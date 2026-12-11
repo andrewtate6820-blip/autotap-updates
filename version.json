@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "3.68",
-  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.68/AutoTapPro.apk",
-  "notes": "Slow net par list loading ke doran tap hue button dobara tap nahi honge. App loading detect kar ke kuch second rukti hai, naye button aate hi khud dobara shuru ho jati hai."
+  "versionCode": 72,
+  "versionName": "3.69",
+  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.69/AutoTapPro.apk",
+  "notes": "Settings mein Check for Updates button add ho gaya hai. Ab kabhi bhi Settings se update check kar sakte hain."
 }
