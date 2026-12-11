@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "3.72",
-  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.72/AutoTapPro.apk",
-  "notes": "Block aur update check ab foran fresh hoga. App fast hai, lag khatam hai."
+  "versionCode": 76,
+  "versionName": "3.73",
+  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.73/AutoTapPro.apk",
+  "notes": "Overlay permission fix ho gayi hai. Block aur update check foran fresh hoga. App fast hai, lag khatam hai."
 }
