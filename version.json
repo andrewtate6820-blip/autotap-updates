@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "3.73",
-  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.73/AutoTapPro.apk",
-  "notes": "Overlay permission fix ho gayi hai. Block aur update check foran fresh hoga. App fast hai, lag khatam hai."
+  "versionCode": 77,
+  "versionName": "3.74",
+  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.74/AutoTapPro.apk",
+  "notes": "TikTok Asia aur clone mein button detection theek ho gayi hai, profile nahi khulega. Dual-cloner apps bhi list mein aayengi."
 }
