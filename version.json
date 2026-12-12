@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "3.74",
-  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.74/AutoTapPro.apk",
-  "notes": "TikTok Asia aur clone mein button detection theek ho gayi hai, profile nahi khulega. Dual-cloner apps bhi list mein aayengi."
+  "versionCode": 78,
+  "versionName": "3.75",
+  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v3.75/AutoTapPro.apk",
+  "notes": "Profile khulne par foran Back hoga, list ke baghair koi tap nahi hoga. Button detection aur sakht ho gayi hai."
 }
