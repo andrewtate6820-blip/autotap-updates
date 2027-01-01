@@ -1,6 +1,6 @@
 {
-  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v4.15/AutoTapPro.apk",
-  "notes": "Clone apps now show in the app list. Tap an app that has clones and choose Original or Clone from the Open which one popup. The 500 free actions protection and every other setting are unchanged.",
-  "versionCode": 118,
-  "versionName": "4.15"
+  "versionCode": 119,
+  "versionName": "4.16",
+  "notes": "WhatsApp now opens in simple WhatsApp first. Clone apps, the 500 free actions protection and every other setting are unchanged.",
+  "apk": "https://github.com/andrewtate6820-blip/autotap-updates/releases/download/v4.16/AutoTapPro.apk"
 }
